@@ -1,0 +1,33 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css");
+
+#displayFlex {
+    height: 50px;
+    background-color: rgb(172, 216, 82);
+}
+/* 
+.Menu {
+    list-style-type: none;
+    display: flex;
+align-items: center;
+justify-content: center;
+    gap: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+
+    
+    li a {
+        text-decoration: none;
+        color: rgb(235, 228, 228);
+        font-family: "Varela Round", sans-serif;
+
+    }
+} */
+
+.custom{
+    color: white;
+}
+.btn{
+    background-color: rgb(5, 69, 219);
+}
