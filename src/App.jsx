@@ -1,8 +1,8 @@
 import './App.css'
-// import './components/Navbar.css'
+import './components/Navbar.css'
 import Navbar from './components/Navbar.jsx'
 import Card from './components/Card.jsx'
-// import Footer from './components/Footer.jsx'
+import Footer from './components/Footer.jsx'
 import Pegination from './components/Pegination.jsx'
 
 
@@ -15,8 +15,8 @@ import Pegination from './components/Pegination.jsx'
     <Card />
 
       <Pegination /> 
-         {/*
-      <Footer /> */}
+         
+      <Footer />
       
     </>
   )
